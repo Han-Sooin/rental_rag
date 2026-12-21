@@ -1,0 +1,8 @@
+streamlit
+chromadb
+openai
+python-dotenv
+transformers
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+pysqlite3-binary; sys_platform == "linux"
