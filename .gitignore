@@ -16,8 +16,6 @@ __pycache__/
 .vscode/
 .idea/
 
-# ChromaDB
-mychroma/
 
 # Generated files
 *.log
